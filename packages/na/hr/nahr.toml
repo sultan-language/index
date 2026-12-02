@@ -3,5 +3,5 @@ name = "nahr"
 [[versions]]
 version = "0.1.1"
 git = "https://github.com/supax0/nahr.git"
-commit = "52953e2f953ff8061b686bf0e29b9eabf28dfb8d"
-checksum = "sha256:02107f24d2d6b4d362aff7be8e7ce99d54d5f3e4c03eb41537ae359fe629e01c"
+commit = "bb9a5725aea38495100cbfb8d293bc3cda550a92"
+checksum = "sha256:f6b8704dc867b2dd8bab6e1b74f0b099f19947fb0a9bbc7de3000a63383ec4bc"
