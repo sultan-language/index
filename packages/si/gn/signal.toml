@@ -1,0 +1,7 @@
+name = "signal"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/signal.git"
+commit = "53abd2cb6c6e177cabd01d943e1b2d0ec68f157c"
+checksum = "sha256:684efb2910c5dba4755c7b5c9ec18be1fb384e2283e8c0c224f783c0d1326bed"

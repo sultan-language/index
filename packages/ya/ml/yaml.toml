@@ -1,0 +1,7 @@
+name = "yaml"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/yaml.git"
+commit = "e33183c73e8ebb43f0b91df1ec2a7e3f8c954cf6"
+checksum = "sha256:555f9a89521bda659d8a77d47bab53a91aec78f715447a6e951142e243730d30"

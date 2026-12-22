@@ -1,0 +1,7 @@
+name = "mime"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/mime.git"
+commit = "014e9c60c120b57613546af82454896e8f80b161"
+checksum = "sha256:83d15f8780790e55331774960a1cc5073da5413b928f691ca2e0de3c50114277"

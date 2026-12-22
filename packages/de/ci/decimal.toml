@@ -1,0 +1,7 @@
+name = "decimal"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/decimal.git"
+commit = "02cf95561e28e8944c393e1c1ca9424a654227d4"
+checksum = "sha256:9bdf9fa1d1a40411e0f36e7e98a61db6c3fd6f36070cbdec075dffc3cdd98e88"

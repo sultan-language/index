@@ -1,0 +1,7 @@
+name = "toml"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/toml.git"
+commit = "d4018eb08bca6afc15a71f0a6cdd54b36e85f4ee"
+checksum = "sha256:e4e71f8daf4bfb9dd6402e666a24ada6de9b2dafa6b64086dadae0da30bfdc1d"

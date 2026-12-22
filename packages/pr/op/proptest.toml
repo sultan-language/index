@@ -1,0 +1,7 @@
+name = "proptest"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/proptest.git"
+commit = "96409bc6d75974082f9a41401afc0923428ddea9"
+checksum = "sha256:e2a4295e92883950fd0ccdc6ce7f563f5cd95572668a3b9bdbd1bd5cdb082a0a"

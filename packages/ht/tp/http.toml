@@ -1,0 +1,7 @@
+name = "http"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/http.git"
+commit = "ceded7065104d7cb82c8e23fc77b0cd01242a6a1"
+checksum = "sha256:96215de769bdae34bb8d4236c37eed0ff4024d63152488b4e5532cef9fc0157d"

@@ -1,0 +1,7 @@
+name = "compression"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/compression.git"
+commit = "c62a5126eae02089e333b7d3d761911a80e0cab2"
+checksum = "sha256:1c724a0412df03f90fad18ff27175cc66b11a1e34e0e11e428776e50d3a26955"

@@ -1,0 +1,7 @@
+name = "log"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/log.git"
+commit = "fb80518f4ff8a71f655f0bf7a2bd9c2b5851b8e8"
+checksum = "sha256:c215a678ccb797576886437e0c2ba9dce799ec49677c55b4cb2196e4d73ff239"

@@ -1,0 +1,7 @@
+name = "wait_group"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/wait_group.git"
+commit = "9753a56d8ebc2e94f6c7f770f9d6ec89048c122a"
+checksum = "sha256:448fe274bda71485622d8366fc47ec0773734e20776b83995d225df4ff58af5c"

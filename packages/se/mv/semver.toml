@@ -1,0 +1,7 @@
+name = "semver"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/semver.git"
+commit = "f7bc4a7748856ea5b213fef6d76caa501410c850"
+checksum = "sha256:4939bac8528f3ca40e1b3846896a2cf0199a9ed803af405decb003a5493f4882"

@@ -1,0 +1,7 @@
+name = "xxhash"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/xxhash.git"
+commit = "2b7ed70fdddbc7ae7f064700c9753628b86db31b"
+checksum = "sha256:758592838d0f1c885d2a54bb56e63419af9e5741f51bedaddb3ed01cfce8c762"

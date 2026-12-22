@@ -1,0 +1,7 @@
+name = "archive"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/archive.git"
+commit = "7ee3c555e88c2079b14331a8bcdec5949eebee93"
+checksum = "sha256:2b85ba15dde456b690ef7ef3b1964ebee674423e624cbefcf33ce23872f3365c"

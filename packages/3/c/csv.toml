@@ -1,0 +1,7 @@
+name = "csv"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/csv.git"
+commit = "4b85fea6a5b018af9fbd71d1f36a94c5f5714d37"
+checksum = "sha256:77e883cdcc2aac12248b0637916257f041baf50f6f2623a420df411a3d39af31"

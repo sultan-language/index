@@ -1,0 +1,7 @@
+name = "tls"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/tls.git"
+commit = "108302b3746d805e8f79766949317ba488c03016"
+checksum = "sha256:5d9b9965b3a05019e10ea037d1963cda45210e9bafff773acde97170172408cf"

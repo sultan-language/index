@@ -1,0 +1,7 @@
+name = "uuid"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/uuid.git"
+commit = "5766967b0f97cbb7e563df7758d4be59c440207f"
+checksum = "sha256:d465d38e82aafb925c907eb8e7e8d0bd944fcd116c42193ec9b5db6e37a67533"

@@ -1,0 +1,7 @@
+name = "bigint"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/bigint.git"
+commit = "36c45d7aaa18fbe97b67020b3ccff30268d6c7ec"
+checksum = "sha256:4183193deaf7ef7f80ad4c9f7aea3c994d3116cf498a96f4a270ee5f4ef693b2"

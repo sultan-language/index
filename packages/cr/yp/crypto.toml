@@ -1,0 +1,7 @@
+name = "crypto"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/crypto.git"
+commit = "98c34ee0740aa4b14c91273b6aee6ce1ad17f857"
+checksum = "sha256:bf202fe51af658e9eead7a161df974bf067cf5ff9c784b9084cfebfa85cb223a"

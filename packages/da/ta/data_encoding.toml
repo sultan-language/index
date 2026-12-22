@@ -1,0 +1,7 @@
+name = "data_encoding"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/data_encoding.git"
+commit = "d5647df0e66b29d29625e37b01570517606158a5"
+checksum = "sha256:65f228ca3f9170bd8b2858064d51e842957ecd0ae4012c9c1090b42f278ee98e"

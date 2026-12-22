@@ -1,0 +1,7 @@
+name = "messages"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/messages.git"
+commit = "0aa08b9e0c5f0bab072df432daab480e665bf215"
+checksum = "sha256:dbab4cf5a1c289054bacc2fd7fb0e458fe17bb169c82f141a336b5a6c2f20a81"

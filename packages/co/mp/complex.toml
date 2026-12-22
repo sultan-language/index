@@ -1,0 +1,7 @@
+name = "complex"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/complex.git"
+commit = "37a54f63a6a25ea8d9588ddfcd5faba0b8c2edf8"
+checksum = "sha256:afeb42eed5e2fca34d213d369c3c5033064ba72da32f79de8a04d4328caa9609"

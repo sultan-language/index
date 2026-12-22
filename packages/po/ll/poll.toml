@@ -1,0 +1,7 @@
+name = "poll"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/poll.git"
+commit = "eba15a396a37cd219fc63c5537cc54a08bade8a7"
+checksum = "sha256:3003933ab381de64e2bd5cd05a775b167d65fc7dfa3f5feb1cb97da77ce888c9"

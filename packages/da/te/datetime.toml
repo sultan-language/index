@@ -1,0 +1,7 @@
+name = "datetime"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/datetime.git"
+commit = "11a3cf659d8f179e7b7b27dce50af495eafc55ea"
+checksum = "sha256:b58bb80ac5104e91a20c2032c3f9dcc1af0860491a1fd152afecfeb0e1ec1617"

@@ -1,0 +1,7 @@
+name = "walkdir"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/walkdir.git"
+commit = "9e36457793637cb8363e5bd8ce3914250c2169a7"
+checksum = "sha256:926947259fc7c4c59a83737155ca509247f9b5b9b7b0f7ff416832883f5a10fa"
