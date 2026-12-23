@@ -3,5 +3,5 @@ name = "crypto"
 [[versions]]
 version = "0.1.2"
 git = "https://github.com/supax0/crypto.git"
-commit = "98c34ee0740aa4b14c91273b6aee6ce1ad17f857"
-checksum = "sha256:bf202fe51af658e9eead7a161df974bf067cf5ff9c784b9084cfebfa85cb223a"
+commit = "8348e7611169a8e2e3b86da826266d507dc6aaac"
+checksum = "sha256:e967aaf3b5385edc716f07b9765dba0c3c8d6771c7d31e5e518bb7bee69c89b4"

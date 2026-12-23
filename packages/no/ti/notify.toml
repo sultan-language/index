@@ -3,5 +3,5 @@ name = "notify"
 [[versions]]
 version = "0.1.2"
 git = "https://github.com/supax0/notify.git"
-commit = "12cea7e43b3ecd44a0f44f5018cebf05698c6d9d"
-checksum = "sha256:4aa4d33734f30ca82ceef9e0a664280a441a26887081ee0d86fa25fb4d08bc3c"
+commit = "9aef14df2693f0fac5fbbd63e8795f4beeb295f1"
+checksum = "sha256:554bf9bb7b002f44f8eb98546d145b9ec02238b93f51f4c0c7f3a17f70ca1523"

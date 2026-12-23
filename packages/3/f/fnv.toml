@@ -3,5 +3,5 @@ name = "fnv"
 [[versions]]
 version = "0.1.2"
 git = "https://github.com/supax0/fnv.git"
-commit = "1cb952e50a6ec96c8ca8e6c7a645ec2d09f3fbbd"
-checksum = "sha256:b007203dd959c3c7679c59cfdcba37bba9c88d6379cb951ff0d7fcffdb4b7758"
+commit = "d28382bfed86ff2e3b95e524292b8123e1038fe6"
+checksum = "sha256:76fcd50e79025dea2c8d44a03897fbd60a5087cfb0f35c5c333e67e2c50c2171"

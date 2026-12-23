@@ -3,5 +3,5 @@ name = "bigint"
 [[versions]]
 version = "0.1.2"
 git = "https://github.com/supax0/bigint.git"
-commit = "36c45d7aaa18fbe97b67020b3ccff30268d6c7ec"
-checksum = "sha256:4183193deaf7ef7f80ad4c9f7aea3c994d3116cf498a96f4a270ee5f4ef693b2"
+commit = "f6a7393e97eb8a61e2c33cb55eeafdd5f0f65963"
+checksum = "sha256:3849b9646d13bd6ba1a03b47f22d05de98aa0c63569ac24c6b2f0c1246b998d0"

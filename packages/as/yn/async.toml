@@ -3,5 +3,5 @@ name = "async"
 [[versions]]
 version = "0.1.2"
 git = "https://github.com/supax0/async.git"
-commit = "cdd5352d06223ede5e588ce2817933a6cd257ba9"
-checksum = "sha256:25cf6c390d2cbc729fe7934e426b111e2b73c02f290ef3f4bc7f5a2d40a0cf64"
+commit = "df3c24b06687bb51171fe2c69873e2f69527bb7a"
+checksum = "sha256:07994c7cd5af7fbc400b1ff2faa301c13769e25be130076832730368f9088c3b"

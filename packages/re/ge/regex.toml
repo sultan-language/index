@@ -3,5 +3,5 @@ name = "regex"
 [[versions]]
 version = "0.1.2"
 git = "https://github.com/supax0/regex.git"
-commit = "e7bbcccae2875e32b35a10f0a037f46a8ae6f23f"
-checksum = "sha256:16e1a90e498c92f3dd3b53756b91b813f185ba01d261a7fd6214001cbf703abd"
+commit = "6ee16597c424e47fcfd3f85e6178f992afe3079e"
+checksum = "sha256:055284e36edffd40fdc4a733941f533593158b393102ec2333d9371ee76b1968"

@@ -3,5 +3,5 @@ name = "xml"
 [[versions]]
 version = "0.1.2"
 git = "https://github.com/supax0/xml.git"
-commit = "1bb9d8fcd816282520c93a9bda44ff3c097b2ae5"
-checksum = "sha256:652aa52fe4ae90336fb552d54738654c6fa869c2ce928bd6a58c16e490b682dc"
+commit = "7c72d447f64cdd9c1b82a57fb50edbbd74339e4d"
+checksum = "sha256:2e9506d32fa7dc8b3f238b483d8c72299f4eaab4c0328c602b2cbd54a58edda0"
