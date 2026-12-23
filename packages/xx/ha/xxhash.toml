@@ -3,5 +3,5 @@ name = "xxhash"
 [[versions]]
 version = "0.1.2"
 git = "https://github.com/supax0/xxhash.git"
-commit = "68b7c60191c91b3bc630f19d59ea2df9b8f1be14"
-checksum = "sha256:3638062483207373fc3fe7ee56b1869b1893263f4e91ab0e01d532f67648c7a0"
+commit = "7229e999545592593ab7739cd2c313a42929db13"
+checksum = "sha256:a923141b376d28a426f35aa15311bf14bf3598e5f5e0104ede543064ab722c4a"

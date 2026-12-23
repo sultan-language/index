@@ -3,5 +3,5 @@ name = "walkdir"
 [[versions]]
 version = "0.1.2"
 git = "https://github.com/supax0/walkdir.git"
-commit = "c1ba055fbd70a99c1892504593ef51d560326cd4"
-checksum = "sha256:1bb965a28a5c9337f88563c2f69d2dd0bfae4d52db9b817f0196e9985c29e37f"
+commit = "7713094b401e629b3d1bd18d1fa9ae292e758452"
+checksum = "sha256:b84aa4c945ace5fabd7ddccfa3848012dfe28527edaba3f3233795b140aad3c2"

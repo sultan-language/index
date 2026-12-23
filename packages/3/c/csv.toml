@@ -3,5 +3,5 @@ name = "csv"
 [[versions]]
 version = "0.1.2"
 git = "https://github.com/supax0/csv.git"
-commit = "321a2b63dee270283016b09e7860d3dad2a088a9"
-checksum = "sha256:1fb39ef0382f2ee898ca059b2180085ef49c0a30a2340d77b5b2a99e6716d82e"
+commit = "003f0dc66f1249f57378a7dcf31fbe98f3ac93f9"
+checksum = "sha256:c23a61c30807642331f52567226e50f12d3ffd91a3c5a8ce1bec63c70d65a226"

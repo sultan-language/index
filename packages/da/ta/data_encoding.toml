@@ -3,5 +3,5 @@ name = "data_encoding"
 [[versions]]
 version = "0.1.2"
 git = "https://github.com/supax0/data_encoding.git"
-commit = "6c38dae91c7dd4b7daa98136b839694ebed1681b"
-checksum = "sha256:00512180c2b4b3d01afca3f859ea2cb84356e25fe3fa35bd99fdc85f6c1aba0f"
+commit = "d3379848de975ad1327fba801fb0c45fa00c83a5"
+checksum = "sha256:70be6bf6586725f3bbea8c9fe4c1273976be87ecc44b3258d0c0e4e20474a9d0"

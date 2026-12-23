@@ -3,5 +3,5 @@ name = "json"
 [[versions]]
 version = "0.1.2"
 git = "https://github.com/supax0/json.git"
-commit = "b80c82bb90f03f099e3288f5b1a11da4235c30eb"
-checksum = "sha256:fc77d8e1ec91eb79b7c230831abfb8dbb19da01d047a8f21f2118ae7a7bc523b"
+commit = "d7d6470cfbb406bcc0380c148329bdea31d39548"
+checksum = "sha256:d8fd466eae5b88830248745d792313227125a677516e88c9a1975d4f47cf07f3"

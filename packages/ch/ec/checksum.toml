@@ -3,5 +3,5 @@ name = "checksum"
 [[versions]]
 version = "0.1.2"
 git = "https://github.com/supax0/checksum.git"
-commit = "cdf4f6253d645eae09a131227a195c5953695cc9"
-checksum = "sha256:672d6d959167d20132c7f853cf7dbd46b215c61fc2eacf0d43f4da0576a40513"
+commit = "9fcaf08cb048ef77b5b25e41a7a01d780ef01935"
+checksum = "sha256:47c561f67561fe57564e202e6ac6b2ab5e652b1de974789697d35cea0523ec9b"

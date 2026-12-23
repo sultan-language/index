@@ -3,5 +3,5 @@ name = "messages"
 [[versions]]
 version = "0.1.2"
 git = "https://github.com/supax0/messages.git"
-commit = "2a8582584d736ac087ed6227de0e2cbf9d9e0207"
-checksum = "sha256:77de5d3556b4022f18ef59ee4b9228222dd41a3c49ddd0808349c6867e7dbcb9"
+commit = "1234e9ddda2a9dffb6426e391b0e30a557aec4fd"
+checksum = "sha256:4c5816e877693e6034b6d18f56bd0a872d116ece841feb0190e37c463c41b064"

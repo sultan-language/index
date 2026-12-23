@@ -3,5 +3,5 @@ name = "cli"
 [[versions]]
 version = "0.1.2"
 git = "https://github.com/supax0/cli.git"
-commit = "0131146f2bc36fe9f7136b31306f70e1da58964d"
-checksum = "sha256:d252c9db45b45f63ca9925cc44e450d86c83eb4bd8e6780e746f6791b09ac612"
+commit = "de0774284812bed666258d8dcdca053c0388ae86"
+checksum = "sha256:551994e5ac69a8df90ccdec56f4a1a6438fcead9f84d2f490a680e8eb757c985"

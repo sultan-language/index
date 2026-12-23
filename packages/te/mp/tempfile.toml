@@ -3,5 +3,5 @@ name = "tempfile"
 [[versions]]
 version = "0.1.2"
 git = "https://github.com/supax0/tempfile.git"
-commit = "31b9c03663c585db79af9beaeddb0effcfb7d106"
-checksum = "sha256:83e116c6b81e64ccf462a3a45a06a3945e61afa1810b94dda54a3eab445ed3b7"
+commit = "2efc27710fab47a3551c7dce6a6ec71b0380aee5"
+checksum = "sha256:1bf9dd975ae024d4d7df0fb43da05abe1f58ddedba007465b7301835f204fe7f"

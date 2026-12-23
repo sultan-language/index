@@ -3,5 +3,5 @@ name = "compression"
 [[versions]]
 version = "0.1.2"
 git = "https://github.com/supax0/compression.git"
-commit = "e9824ba0673c7649df87230c028b54d420633516"
-checksum = "sha256:ea846255302a6a9df973d611c77fbb99d4b0ca88e074d9f4ac4545583c64c495"
+commit = "c809ae1e43dbdf244461ea96eb96ce57c804d234"
+checksum = "sha256:381163c92e2bdde4f1f44d626e5771988a7db3a3ae50c7d82aef477fab952abd"
