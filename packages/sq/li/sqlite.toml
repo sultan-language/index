@@ -1,0 +1,7 @@
+name = "sqlite"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/sqlite.git"
+commit = "4fcc1fabd9c0ef24f43d8102c89dcd9ba13b57c8"
+checksum = "sha256:b4c898d7f620eb94c87d31a78b9ea19ae693d4d53580c1c52cf7ae2c28db5d4e"
