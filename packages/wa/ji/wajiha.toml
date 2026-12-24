@@ -1,0 +1,7 @@
+name = "wajiha"
+
+[[versions]]
+version = "0.1.0"
+git = "https://github.com/supax0/wajiha.git"
+commit = "0e5c8c1d165200bcb28265d373f988d37491dc4d"
+checksum = "sha256:d1cbc1fa7b6e3a3c1264b904e6fe65b103af1163ac2671e1f55c1e80ddb5abe0"

@@ -3,5 +3,5 @@ name = "unicode_algorithms"
 [[versions]]
 version = "0.1.2"
 git = "https://github.com/supax0/unicode_algorithms.git"
-commit = "b3e4d2ef3d3d3301762230d6df43aa93b57e6172"
-checksum = "sha256:dd7fad67048660e957c61e3166b0e80202a1fc2ef83ecc9e4686455dd771983a"
+commit = "134220253bb50a80a260168361fa2f012c5571b1"
+checksum = "sha256:16176ba2cef2bfba454fe4c160b7983f79996aa944528e7e165d373f454ffb44"

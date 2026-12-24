@@ -1,0 +1,7 @@
+name = "png"
+
+[[versions]]
+version = "0.1.0"
+git = "https://github.com/supax0/png.git"
+commit = "b4ac8b246c94a2c5737584a4c80635c929fc7b2f"
+checksum = "sha256:3b3206fed4ed579356e9c0816fd9aad196954fc0c4c1e1d17485c86f728aa849"

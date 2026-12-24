@@ -1,0 +1,7 @@
+name = "text_layout"
+
+[[versions]]
+version = "0.1.0"
+git = "https://github.com/supax0/text_layout.git"
+commit = "4ec85ff68d3839c24d51905c0310931986070ba2"
+checksum = "sha256:5dde13e5f837af17e1404ee71f59e74a98d81bc47c36b018f15d42996c5775a3"

@@ -1,0 +1,7 @@
+name = "graphics"
+
+[[versions]]
+version = "0.1.0"
+git = "https://github.com/supax0/graphics.git"
+commit = "b6ae766fd99b81b9b09828ae31b6b599bcc58cef"
+checksum = "sha256:6b41b585eb74427f45689e5506ac19987fad212506d7f7abd9515368d2686181"
