@@ -1,0 +1,7 @@
+name = "c_macos"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/c_macos.git"
+commit = "26500628a2dfbed25749179cabb56fe044c67da3"
+checksum = "sha256:fc6d8efe22978c3f381948a2eca86c5fcc585ca52485bfd2d7147ec5fc808290"

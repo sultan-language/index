@@ -1,0 +1,7 @@
+name = "c_vectors"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/c_vectors.git"
+commit = "b7c1ad1a6d00742b6c1f6e83a23fd654e029a975"
+checksum = "sha256:d0de760d032b140e97a2aef9a4f2ff380f34cb34a6097b58f099e6e1f22af2a0"

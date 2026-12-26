@@ -1,0 +1,7 @@
+name = "c_windows"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/c_windows.git"
+commit = "fc2f62fa2ef3bb5a0024ca5d2f0dc3d01c626348"
+checksum = "sha256:934d328f48906b1af5691a802f5453d8f1e477cf5866722ae6f2862b52374a46"

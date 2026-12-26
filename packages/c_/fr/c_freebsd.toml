@@ -1,0 +1,7 @@
+name = "c_freebsd"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/c_freebsd.git"
+commit = "5dd453dd585ce593d6ab47aa0066f21dc8704e88"
+checksum = "sha256:9cbdf3a60f2286f4b77a885e5cb332983dd2933ca14c7220c04b9aca1501636e"

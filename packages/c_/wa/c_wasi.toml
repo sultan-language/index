@@ -1,0 +1,7 @@
+name = "c_wasi"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/c_wasi.git"
+commit = "fe6b84c89370a129bbf6c1d3fcaa3b88419ac516"
+checksum = "sha256:3cfe5f6de84a4f8ba27378ccca2d2b1e56276702637053a1acfcf4412dd4e498"

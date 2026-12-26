@@ -1,0 +1,7 @@
+name = "c_linux"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/c_linux.git"
+commit = "486e954f039ea1c2f2730bd7dcb577839ffec6e4"
+checksum = "sha256:4f7b7ff9b8852866d3de2a8257210f19ea95191b69578563b258e0eb7a102652"
