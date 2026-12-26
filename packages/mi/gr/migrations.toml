@@ -1,0 +1,7 @@
+name = "migrations"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/migrations.git"
+commit = "e9f5fea894d3aa104a2132e2c553de7fc5813dc3"
+checksum = "sha256:2f8b4fa8e218a851b12d37e55aac8405a871e8cbf29358e46870404676e5166a"

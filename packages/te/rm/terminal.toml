@@ -1,0 +1,7 @@
+name = "terminal"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/terminal.git"
+commit = "d10ad7a46c6d0aaeddf47c90aa5d743359f7bbce"
+checksum = "sha256:e1b62ec5e48fe157ab9800e7b14bf07a80810094dd77f2a9306694e35a0e0214"

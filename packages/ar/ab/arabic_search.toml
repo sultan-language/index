@@ -1,0 +1,7 @@
+name = "arabic_search"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/arabic_search.git"
+commit = "52afa06709511f15e87673a83b37787d1e8607ad"
+checksum = "sha256:eda935d3337509c6e31ca2e849ff17cf600de4e91fa5a5513914f293c59ae3a7"

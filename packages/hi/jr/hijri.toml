@@ -1,0 +1,7 @@
+name = "hijri"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/hijri.git"
+commit = "dc8ca9309c07330148c14905b5a3eecc342a8f88"
+checksum = "sha256:a5dcc364a229599c4b13d7c33a1f486cf4a55ebdb74d95fb861e7300d83a4395"

@@ -1,0 +1,7 @@
+name = "config"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/config.git"
+commit = "158f2b8c2e57cb516bad384e35019bf927c2e695"
+checksum = "sha256:bddaf72f61f529e349229adf3a5059b4aaf0d43b479f396193c1309faa0bf8ef"
