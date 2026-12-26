@@ -1,0 +1,7 @@
+name = "matrix"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/matrix.git"
+commit = "502121d5051a1148fa21b81ecb7247b1d3a88b5c"
+checksum = "sha256:9891fb8ffcaaa98a93eb1b9144ca61f455bf8472e98700a97b34316e24655369"

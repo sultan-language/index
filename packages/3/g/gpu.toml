@@ -1,0 +1,7 @@
+name = "gpu"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/gpu.git"
+commit = "d7b59cb53ce45d1ef2dd653e4cd1917e2f2bba83"
+checksum = "sha256:63cea62444fd7fa4014c1e6d8717151a0ff923be547abe6e929097b547972fa7"

@@ -1,0 +1,7 @@
+name = "printing"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/printing.git"
+commit = "21b990f74bca10648b33485a7204363cc9a50539"
+checksum = "sha256:39cfe2f0b77442775c03da5d446b84a31f7048bc94528cbfbc96223b7fc7b15a"

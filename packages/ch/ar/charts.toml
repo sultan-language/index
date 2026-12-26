@@ -1,0 +1,7 @@
+name = "charts"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/charts.git"
+commit = "10ce06065f2bc8e363b4294a38dca5e139be288f"
+checksum = "sha256:c1ffe1049c44ffc27413be46bc50beb157d7c31a2eb60964dc0d64fd31964d0a"
