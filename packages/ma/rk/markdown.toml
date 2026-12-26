@@ -1,0 +1,7 @@
+name = "markdown"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/markdown.git"
+commit = "1d0287c0674129579b5f45e38cfc3f5ec0b8aec3"
+checksum = "sha256:d9298e7be0b9300f5a51e18d67c622f5920968d9ae94fc3b4b82d4270581f34e"

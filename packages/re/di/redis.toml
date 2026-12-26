@@ -1,0 +1,7 @@
+name = "redis"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/redis.git"
+commit = "da0fa0dfe4e6610d0a6a9c1c4e2d6ba239a57cbf"
+checksum = "sha256:a03ba61e4e05f187ef11c90256b5798a9a97863d57112e9572f785da8b4e1cd3"

@@ -1,0 +1,7 @@
+name = "postgres"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/postgres.git"
+commit = "3b61a4a51a800f727bbe5ac88e0ee9ecea9bfbdc"
+checksum = "sha256:e1e9c4bc3634be62616e5767fa45bc0a415c1db61c8a790730c49b5cbfa65a74"

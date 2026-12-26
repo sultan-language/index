@@ -1,0 +1,7 @@
+name = "jwt"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/jwt.git"
+commit = "b267f7de5a4dcc8a658f7ac2496a0da719ddcb33"
+checksum = "sha256:a4eb9d8bde9f7e573bc8020a8aca8018f27c865a8913c5f89c03d3fda929fb62"

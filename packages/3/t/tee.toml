@@ -1,0 +1,7 @@
+name = "tee"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/tee.git"
+commit = "25c6d1a50f2d7e93238e2035449fddee562775f4"
+checksum = "sha256:7c34449ee7524bf96c4c292dcea31ad25ab09b6c62dd2cce3113d1ced5bb14f4"

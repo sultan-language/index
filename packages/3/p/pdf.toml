@@ -1,0 +1,7 @@
+name = "pdf"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/pdf.git"
+commit = "76ba811e5ef470da9e02b26468b8afb2815c6eba"
+checksum = "sha256:6d37979ca3c1965f08030d4ab4270749d4215e465badad03244217038f1ea3c1"

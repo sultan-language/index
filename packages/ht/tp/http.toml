@@ -3,5 +3,5 @@ name = "http"
 [[versions]]
 version = "0.1.2"
 git = "https://github.com/supax0/http.git"
-commit = "8ed9e0752ba52231bf30f7fdeba8029df6e44679"
-checksum = "sha256:c870b93404fe306ccec97fe77a59af94194ca4df0cbe307376727e96f34bd2e1"
+commit = "e4c0b4b19e2797df651c8665306333dd19ba4949"
+checksum = "sha256:96975fedf63325db96647478fcdc00b35f3d8377c9b2aa9340f5ce7fc49e26ce"

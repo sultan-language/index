@@ -1,0 +1,7 @@
+name = "html"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/html.git"
+commit = "15cb92a38c5fdb0613da21645e8370b83db106aa"
+checksum = "sha256:cb9f080ff0bb413229f9af4b2240ff0de81941f562c7a22be730724fd734aade"

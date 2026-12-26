@@ -3,5 +3,5 @@ name = "bitset"
 [[versions]]
 version = "0.1.2"
 git = "https://github.com/supax0/bitset.git"
-commit = "ca89a4050f6ebf335be6be1feea2d3aace013606"
-checksum = "sha256:f8dde52984988f6d1dbe251051c332aff26434b726d85de8d84a96ae0ce6151d"
+commit = "a2de86ad2d8d92e3cbe4fa47430be22130c10258"
+checksum = "sha256:7cb7048d66eb3968f8c5a5d26308082f7cee8db002eac0d5606de54ea17258a5"

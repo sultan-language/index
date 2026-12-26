@@ -1,0 +1,7 @@
+name = "unicode_bidi"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/unicode_bidi.git"
+commit = "8c80584274b338d2418dee18bf86b135dc6b8741"
+checksum = "sha256:b85409922eb0d7da079ec06dd18796a9e5660c2896a2d7bae560a6272e54ced9"

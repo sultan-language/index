@@ -3,5 +3,5 @@ name = "poll"
 [[versions]]
 version = "0.1.2"
 git = "https://github.com/supax0/poll.git"
-commit = "01961e044c28fb7c806cc132ed1e3acaab38726a"
-checksum = "sha256:8eded0a81336d91249ed81a96d82baa575d9a9a0ee4adee6f7190786d3e9a217"
+commit = "6a4ac7a6a246080b58a77cb907f427f0d58ba3dc"
+checksum = "sha256:af8ebff045f07861c533a61aa5c50deadda7e040b52dc47bf50d2dedd5539306"

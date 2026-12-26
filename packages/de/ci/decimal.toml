@@ -3,5 +3,5 @@ name = "decimal"
 [[versions]]
 version = "0.1.2"
 git = "https://github.com/supax0/decimal.git"
-commit = "2899178cbe141685ba264cddce9b0f0d222b2fe6"
-checksum = "sha256:89fb18dd2a373d70bdc460650a92bd9068a6826926ffffaba86c55d83d88a161"
+commit = "29f23a04211d29c3121c0f0527bb896e140c8066"
+checksum = "sha256:08b307aa61b0e128e0271ff1a8e432913fdeff52141c87b388f79aca2a25978e"

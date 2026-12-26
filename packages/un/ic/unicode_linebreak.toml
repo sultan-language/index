@@ -1,0 +1,7 @@
+name = "unicode_linebreak"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/unicode_linebreak.git"
+commit = "ed23e1f8b3e3805f9d885e51d573bc62d623dbb1"
+checksum = "sha256:99b12a4853d6db7599870be1c310b895cea3ed54add4bfe8c2bd8b6151014c9f"

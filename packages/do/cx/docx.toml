@@ -1,0 +1,7 @@
+name = "docx"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/docx.git"
+commit = "10b1edfadc4aca27951ca06870c6fcc3a9be0a19"
+checksum = "sha256:3a797cb8e886b2a1b3439e91b0304ec79915bf6fd5624b72ea93abdadd109434"

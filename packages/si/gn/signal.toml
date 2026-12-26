@@ -3,5 +3,5 @@ name = "signal"
 [[versions]]
 version = "0.1.2"
 git = "https://github.com/supax0/signal.git"
-commit = "fc6059b35a0fc214c6ceeff1c6b910c755abff3b"
-checksum = "sha256:c7da76a777757e193a87f6508cef64901ca346613b4993e0a5d0b83e3ad34389"
+commit = "c527f5826d8faf1c676b867f28f1fcabe575243e"
+checksum = "sha256:f4a7d251f765b42037e90a09b48f328eb25821dbedc307b70e2809e32ef27351"

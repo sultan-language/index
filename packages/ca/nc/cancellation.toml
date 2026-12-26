@@ -3,5 +3,5 @@ name = "cancellation"
 [[versions]]
 version = "0.1.2"
 git = "https://github.com/supax0/cancellation.git"
-commit = "84da369f57cb395cc3d6a43e7d8253f485e29ede"
-checksum = "sha256:01386ec4ae7d45c804c5262ca201c636b269a1f68b399ba9f7c515d76a1bb42f"
+commit = "e4f3c3d132265aed265d11c6daff4ea2e28c973a"
+checksum = "sha256:0260e7c926bdddaaf8386c0a45f01940094fb5f9cd3fc0b3dbd5658336cf19cd"

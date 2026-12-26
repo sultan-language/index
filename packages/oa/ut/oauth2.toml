@@ -1,0 +1,7 @@
+name = "oauth2"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/oauth2.git"
+commit = "36556f3876ac7e5151144a1d87a57b7ed5303a24"
+checksum = "sha256:9fc0e27fe226c86d8bd054d742f664a5bad89f14a407e82e33a7f3965962534b"

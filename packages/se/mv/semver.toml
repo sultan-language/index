@@ -3,5 +3,5 @@ name = "semver"
 [[versions]]
 version = "0.1.2"
 git = "https://github.com/supax0/semver.git"
-commit = "f46c92a9b4bacb58f8ca47a14f9b3c286e3dee6b"
-checksum = "sha256:9b02dc2f2d78c0c90171193f68cc15d38cf9c4b88144c1af07ee76f49d5b2717"
+commit = "2a701de85cd23fa13c10491701c463912762f786"
+checksum = "sha256:a6ef76d76ffce7dc74e51a4be00311e1aaaa32f2df8e2ab2f812a35b529cb319"

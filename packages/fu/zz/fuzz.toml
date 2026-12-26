@@ -3,5 +3,5 @@ name = "fuzz"
 [[versions]]
 version = "0.1.2"
 git = "https://github.com/supax0/fuzz.git"
-commit = "1b83f1ab95de0759ddb19438ee36b1acb834d2f4"
-checksum = "sha256:3d4863a812675a4c9b7141a0bd8b00603948fd46636b2b079d18110bb9d6ada7"
+commit = "05d03594f8e4adf5ed34d7b11cb1daee91b30c09"
+checksum = "sha256:0625ec6c282c1c4bf76458357439d751a6e5fdf9f858857dacda0a66eca4db8b"

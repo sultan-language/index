@@ -1,0 +1,7 @@
+name = "open_packaging"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/open_packaging.git"
+commit = "5e729dc91b85b0991f601da0b7e7e8167033d3a6"
+checksum = "sha256:1af8a9cd1f00a1899fac56ff558d6e24582941d90328e596f7897b501d628268"

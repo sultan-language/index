@@ -1,0 +1,7 @@
+name = "mysql"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/mysql.git"
+commit = "fe35ae4e04a1fa3076afd3360eae51b29d5c7a4b"
+checksum = "sha256:c3d05d6e3a9350e5995116b4b805290ee269f8db085002983b5459c6b152cfb6"

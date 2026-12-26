@@ -1,0 +1,7 @@
+name = "xlsx"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/xlsx.git"
+commit = "482dadc89fc9bd27dd58efd217de8e04bd1a4843"
+checksum = "sha256:9658f43ed20cde11768bdb2fbf5a241cd2e886489218bda07c83af87db34c78f"

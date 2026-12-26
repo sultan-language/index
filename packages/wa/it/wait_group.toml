@@ -3,5 +3,5 @@ name = "wait_group"
 [[versions]]
 version = "0.1.2"
 git = "https://github.com/supax0/wait_group.git"
-commit = "56311efc45ac764787da47c20fe7c93e9a136c10"
-checksum = "sha256:518ce38b72d86b9aaf870a1d7e5d2a6bbf2e8e4a8e104aba5e0e50fb9d9b70e9"
+commit = "12322eaaf24edae28d297b2e3e6feabf9a1d6418"
+checksum = "sha256:920618cbce5188f7461a8b07171278372ad3740daa0272ab4633c37a848b0314"

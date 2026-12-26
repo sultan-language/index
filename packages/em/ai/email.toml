@@ -1,0 +1,7 @@
+name = "email"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/email.git"
+commit = "a39487b5b6cf2460cf851c0d60de8780338d79c7"
+checksum = "sha256:7faf5d31222eaa63c16db3c72cc6ee8a2e10f5145c4e6b4218ef783ebdbd6729"

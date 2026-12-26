@@ -1,0 +1,7 @@
+name = "unicode_normalization"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/unicode_normalization.git"
+commit = "0be3ed5ebff5ec261ca08daee7a24fbf3465357f"
+checksum = "sha256:95b34abfd33b56eefdd466fa83e5e1d4fca5457b84ed3b9c9ac886d4198ac8e1"

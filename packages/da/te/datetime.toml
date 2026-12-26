@@ -3,5 +3,5 @@ name = "datetime"
 [[versions]]
 version = "0.1.2"
 git = "https://github.com/supax0/datetime.git"
-commit = "afe7fabf87b8e3eb7550fac98058023b1be85e72"
-checksum = "sha256:7bd7bb94949bbcfbc60038c72e8a0fe0b790315e08eca7536ad29f503fcd4d15"
+commit = "14936341e83157960d8af88feb72209b2c653105"
+checksum = "sha256:52fec3c0cfe90053d3bc9fe1245dbc0298104c3f6b08f9469ce0b1cd28954b84"

@@ -1,0 +1,7 @@
+name = "unicode_ident"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/unicode_ident.git"
+commit = "9e226dbfd8c90e6b0cfab971d78d506fc2eb485a"
+checksum = "sha256:fc61a9a80813e9675f369c7357b4bc187c01718fbed788be20b884dc45b0cd7f"

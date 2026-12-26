@@ -1,0 +1,7 @@
+name = "statistics"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/statistics.git"
+commit = "3dc9a3c4d19c4520de8ccfeec79a0e2e6856ea2a"
+checksum = "sha256:8faf8f462b50c10425c70c93b90ad5103c3db5fb5dea1019fe2a14afd1815dcc"

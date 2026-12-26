@@ -3,5 +3,5 @@ name = "uuid"
 [[versions]]
 version = "0.1.2"
 git = "https://github.com/supax0/uuid.git"
-commit = "25598c0cf4de89598aa264b30b2e3d35423004c8"
-checksum = "sha256:899b558a49885281bd58e94b381167c22257c2a663e8419038d27db7176b727b"
+commit = "73cabd37379e52763546415a1b53313e61ff59e4"
+checksum = "sha256:9a73ed118bdc700cc9eabe9ca0e0515606360a245158beb7ea8f247226c23af0"

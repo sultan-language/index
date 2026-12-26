@@ -1,0 +1,7 @@
+name = "unicode_properties"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/unicode_properties.git"
+commit = "5800b445f715dfd463ad1d22e391aa2762f2930d"
+checksum = "sha256:cda0e1cd6a19dccac03be4d2bd66c19a2091485e9f55a2d897c7df4d0b6e0899"

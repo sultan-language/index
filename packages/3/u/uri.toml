@@ -3,5 +3,5 @@ name = "uri"
 [[versions]]
 version = "0.1.2"
 git = "https://github.com/supax0/uri.git"
-commit = "5471aee31569b370660459e70e8a6435106e1c6a"
-checksum = "sha256:daaf703d9fbd2daae5da5a7f2ec0ce5db977eb5fb34afa143509472dbcb688a5"
+commit = "532f57d8ac1d1b0b7985a7324f1699f76ce95e07"
+checksum = "sha256:fc457063e5995a2c982a55a9d7d603a59df021d3e07df4f113b31447bc3a4c9d"

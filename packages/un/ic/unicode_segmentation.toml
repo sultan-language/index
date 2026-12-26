@@ -1,0 +1,7 @@
+name = "unicode_segmentation"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/unicode_segmentation.git"
+commit = "089ba42cee568570cabe3a484e515f9e34811f7f"
+checksum = "sha256:fba5358b467b9be829d51fa23a22f1d622aa28f78adece22cafb92a5d871f63d"

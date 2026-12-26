@@ -3,5 +3,5 @@ name = "arabic"
 [[versions]]
 version = "0.1.2"
 git = "https://github.com/supax0/arabic.git"
-commit = "93b6698d7378f7d44e1d8ad1e846ba4505029e71"
-checksum = "sha256:77c59a725a9f22933fa2b39507951f6aca2aa73fd2c8e37c84db36154227dda9"
+commit = "25735481f548a09bedba1f0ab7c6615f2602f7fa"
+checksum = "sha256:0b9e5056f43c626cd0357a99f5b6d5fd66966075b21f645e993858f2f32af5ab"

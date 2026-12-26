@@ -3,5 +3,5 @@ name = "complex"
 [[versions]]
 version = "0.1.2"
 git = "https://github.com/supax0/complex.git"
-commit = "457eca120e95593fddeb800b44754a00ee141905"
-checksum = "sha256:6d9068b4cbb73baca9a88dace59221369ef2b95c7c51ba908685163c7dfd6a51"
+commit = "045250467e9e12c12324c6d6e56be05589450855"
+checksum = "sha256:8810c0b3ce080c92a01087742b2a7a4982729988b6a8526d1bfddb396a4621d9"

@@ -1,0 +1,7 @@
+name = "memory_map"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/memory_map.git"
+commit = "88029297b335cb17e55882f81e5d8e902707fcd3"
+checksum = "sha256:dfb335be626f49b5b2707a2a1b4548f24bfa19c7bc08c4b7d48f8d1e5fdc871e"

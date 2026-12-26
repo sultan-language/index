@@ -1,0 +1,7 @@
+name = "hashbrown"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/hashbrown.git"
+commit = "95a5b78255c0f4d3427359b0439045ffdef24f66"
+checksum = "sha256:cc0a906a0b449e49f4cb48ba643aa6c35732aacedf5cd04e357cd16ba2ca43de"

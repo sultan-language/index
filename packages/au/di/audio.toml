@@ -1,0 +1,7 @@
+name = "audio"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/audio.git"
+commit = "76b003f5465f632411a6a699fdfa73d88907d1fc"
+checksum = "sha256:6d2c34b01040d5a9c66eed6eecc714dbbe870b0849e62641fc3c31d19e4e4856"

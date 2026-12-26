@@ -3,5 +3,5 @@ name = "wajiha"
 [[versions]]
 version = "0.1.0"
 git = "https://github.com/supax0/wajiha.git"
-commit = "0e5c8c1d165200bcb28265d373f988d37491dc4d"
-checksum = "sha256:d1cbc1fa7b6e3a3c1264b904e6fe65b103af1163ac2671e1f55c1e80ddb5abe0"
+commit = "e24ea39fd0f6423d2a389b6b007305a8715121aa"
+checksum = "sha256:6bb6e550e14e3a111d002fc246cb9aad713ee83e6bc2b2f161ba7f0f31119083"

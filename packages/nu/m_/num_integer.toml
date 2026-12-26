@@ -1,0 +1,7 @@
+name = "num_integer"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/num_integer.git"
+commit = "27a4cb15f63cee47342337f29549292552d4baf1"
+checksum = "sha256:ead44d8914c982974eaf14ef1551fce831bf5ac83eb92f16123bd270f68b0e28"

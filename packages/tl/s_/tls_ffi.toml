@@ -1,0 +1,7 @@
+name = "tls_ffi"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/tls_ffi.git"
+commit = "0dbcb93d86707e41d4921e8e42539555e4017d4f"
+checksum = "sha256:888bc70948b2461f376431849312ecfabe755215cb5527117b04c00cbf7c7c16"

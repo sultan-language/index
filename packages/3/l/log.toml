@@ -3,5 +3,5 @@ name = "log"
 [[versions]]
 version = "0.1.2"
 git = "https://github.com/supax0/log.git"
-commit = "904ed80b8ad520dccd9004217fb4ab1243b6a387"
-checksum = "sha256:4c362561433851e721c795fa099a950eec4115ffe8fb7bc319add7175453866c"
+commit = "bb6282e97cd11482acc428c4caaa483b6e950858"
+checksum = "sha256:0f2a9d3154b5bb3804ff16b1edd8828d11ba91b1b60abf82ba6c02f961432c27"
