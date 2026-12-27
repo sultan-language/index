@@ -1,7 +1,0 @@
-name = "python"
-
-[[versions]]
-version = "0.1.2"
-git = "https://github.com/supax0/python.git"
-commit = "2ecdc32e4dfe6c4fcfb9e2cc69c7306625d1fbc3"
-checksum = "sha256:4877089ebee1d6217f18a188712cc718496a519eb6101afe808c06c4db250a75"
