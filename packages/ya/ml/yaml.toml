@@ -3,5 +3,5 @@ name = "yaml"
 [[versions]]
 version = "0.1.2"
 git = "https://github.com/supax0/yaml.git"
-commit = "aa60253bc0c81799f227892a4321c2bea465f2c0"
-checksum = "sha256:9fec5836797aa6b392e0cf36d3f538787436cd5c7db272f1d2d974bc436cbd58"
+commit = "c22bd127e1c585edcfae08425f2c592f5f800b42"
+checksum = "sha256:43076b0f17ee5e63a445d1f2902e3b2d6a01d19e8cfa3f935f529fffc40f5937"

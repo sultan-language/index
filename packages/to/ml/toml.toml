@@ -3,5 +3,5 @@ name = "toml"
 [[versions]]
 version = "0.1.2"
 git = "https://github.com/supax0/toml.git"
-commit = "abcb7124a9fe6359cc6f027501803ca25a664199"
-checksum = "sha256:929d3c515e5860a02185fda7e0524d1379a7ceb471cb85d4f3a1d0ab3ce3d008"
+commit = "d56d96e785c68c75c401f0ecf4eca227b1ab1c0d"
+checksum = "sha256:9dcd9c18be91d41d23057eadfa9d2bee61d6d3370356bd4e9e54608e933f5506"
