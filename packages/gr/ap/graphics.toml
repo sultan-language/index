@@ -3,5 +3,5 @@ name = "graphics"
 [[versions]]
 version = "0.1.0"
 git = "https://github.com/supax0/graphics.git"
-commit = "cd7f57b2f76e1a6495f8c14d02eb70d1b336dd3d"
-checksum = "sha256:165dfaf10a3c02b15f92f058301d46974ee125d26bb0521787046ca1f993b59b"
+commit = "da91eaa38c8d8e054bd6c61452a94ab48021dfae"
+checksum = "sha256:27e8e9d252b01ac595cb3ee8ac6ad731d911198b5dcddca1d7ecb2430e8a5b9d"
