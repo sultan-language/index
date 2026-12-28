@@ -3,5 +3,5 @@ name = "proptest"
 [[versions]]
 version = "0.1.2"
 git = "https://github.com/supax0/proptest.git"
-commit = "2374a99913962d9cf6c4fac7142fadfef4baad8d"
-checksum = "sha256:3d33702b0cd953c1524f9b3a9ae5380b4f4056b8b78902e107363a19045ca9c2"
+commit = "1f4ae3dc5702bfe5f768f7adb6e1187b291dc34c"
+checksum = "sha256:6407d6ff3427a4920d09783acee4aa2033b0556968f74d7da556e06b9f4597ab"

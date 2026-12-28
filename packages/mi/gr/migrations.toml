@@ -3,5 +3,5 @@ name = "migrations"
 [[versions]]
 version = "0.1.2"
 git = "https://github.com/supax0/migrations.git"
-commit = "e9f5fea894d3aa104a2132e2c553de7fc5813dc3"
-checksum = "sha256:2f8b4fa8e218a851b12d37e55aac8405a871e8cbf29358e46870404676e5166a"
+commit = "5fe0c535cdc6cf7790286086e8154c9cae63a34e"
+checksum = "sha256:3f1068bf34620a6e2692935bb01e759474c622c7fdade84cc01f39ac6481abaa"

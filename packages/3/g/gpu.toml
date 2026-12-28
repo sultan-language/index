@@ -3,5 +3,5 @@ name = "gpu"
 [[versions]]
 version = "0.1.2"
 git = "https://github.com/supax0/gpu.git"
-commit = "d7b59cb53ce45d1ef2dd653e4cd1917e2f2bba83"
-checksum = "sha256:63cea62444fd7fa4014c1e6d8717151a0ff923be547abe6e929097b547972fa7"
+commit = "8b1b431c817ecf32f76d3fdf0537de42284659c4"
+checksum = "sha256:74111b1d009d8f22256a42ddaf7e2b5fb134525582f26ea1ba063a9628f31e10"

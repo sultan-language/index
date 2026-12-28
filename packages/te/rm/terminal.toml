@@ -3,5 +3,5 @@ name = "terminal"
 [[versions]]
 version = "0.1.2"
 git = "https://github.com/supax0/terminal.git"
-commit = "d10ad7a46c6d0aaeddf47c90aa5d743359f7bbce"
-checksum = "sha256:e1b62ec5e48fe157ab9800e7b14bf07a80810094dd77f2a9306694e35a0e0214"
+commit = "658f2ea1744c507ccefc1b9ad2d98e185ec0bc5c"
+checksum = "sha256:f31519161ceb48a39c5c970eebadc37cc8295240faf2d237e4479d70a4c0c2b1"

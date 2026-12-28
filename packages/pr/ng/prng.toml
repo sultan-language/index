@@ -3,5 +3,5 @@ name = "prng"
 [[versions]]
 version = "0.1.2"
 git = "https://github.com/supax0/prng.git"
-commit = "f5ec852a6b231474c768fa262d54bf0883a72486"
-checksum = "sha256:b0cf72b4c81a062a1c62e4f1dce0f36e619ab46c7d896e702c13638dacc5a773"
+commit = "771a40d798c7b481770a60a83fc4d83a8606b287"
+checksum = "sha256:55723bf3ae92af707819e781447c686654948cb96d7c8ab00c4a204cfd213d5b"

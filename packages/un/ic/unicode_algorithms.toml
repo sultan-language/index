@@ -5,3 +5,4 @@ version = "0.1.2"
 git = "https://github.com/supax0/unicode_algorithms.git"
 commit = "134220253bb50a80a260168361fa2f012c5571b1"
 checksum = "sha256:16176ba2cef2bfba454fe4c160b7983f79996aa944528e7e165d373f454ffb44"
+yanked = true
