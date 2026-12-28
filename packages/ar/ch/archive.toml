@@ -3,5 +3,5 @@ name = "archive"
 [[versions]]
 version = "0.1.2"
 git = "https://github.com/supax0/archive.git"
-commit = "eeac0a5b35453eca42dff04fe63c7311a376cf5c"
-checksum = "sha256:11ffb96d4529711297c1d5cf77a63620a0fcb67d1c6a9bd9738b41dffdd01432"
+commit = "aa7992b66e696c9be3af8656721d64861a361523"
+checksum = "sha256:171ac5c59e53281cfed3ce5e8543f1ecbd66ac8bfe697e9049545dca67a78ee2"
