@@ -3,5 +3,5 @@ name = "matrix"
 [[versions]]
 version = "0.1.2"
 git = "https://github.com/supax0/matrix.git"
-commit = "bb006c41e1fe4828785c3c0ef5e5a3f48eef828e"
-checksum = "sha256:861fca1a0e1ef81741b1587cacb361cdcab923fc8e7bcea8f8d84353bb22dcfc"
+commit = "261f958868323d71b0d3ad59d6ba183b945bfcbd"
+checksum = "sha256:13ce855864439072a0b416bb4bde10ee0d9e8f6e5a9de3ece25c7576d9bff85b"

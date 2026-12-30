@@ -1,0 +1,7 @@
+name = "offload"
+
+[[versions]]
+version = "0.1.2"
+git = "https://github.com/supax0/offload.git"
+commit = "01c5377639090c95a2e627ef20b8ceb3411e1d5e"
+checksum = "sha256:0f67581bc671ccf9ee63d66608bc7d5ebcc088fd6c1a536a472cb385a831f264"

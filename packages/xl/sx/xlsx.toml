@@ -3,5 +3,5 @@ name = "xlsx"
 [[versions]]
 version = "0.1.2"
 git = "https://github.com/supax0/xlsx.git"
-commit = "a2b91a314fc39c71aac4c5bf47fe0c04b52b9add"
-checksum = "sha256:bf6b2963f84f5eb6059e49d6176c551b21c7974f773d46c8f34b8b5d7620266f"
+commit = "3e4117e583a93912cb55bc393e80bf5fa2d2fe5f"
+checksum = "sha256:508f4c7e964480bc0e892720b78aa789277f73f4f7a3d3890f25bdeb38b68060"
